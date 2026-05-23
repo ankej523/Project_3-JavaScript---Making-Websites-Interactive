@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">Ankej Kumar</h2>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="darkModeBtn">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Ankej Kumar</span></h1>
+
+      <h2 id="typing"></h2>
+
+      <p>
+        Frontend Developer | JavaScript Learner | Web Designer
+      </p>
+
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+
+    <p>
+      I am a passionate web developer who loves creating modern and interactive websites using HTML, CSS, and JavaScript.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Responsive personal portfolio website.</p>
+      </div>
+
+      <div class="card">
+        <h3>Calculator App</h3>
+        <p>Simple calculator using JavaScript.</p>
+      </div>
+
+      <div class="card">
+        <h3>Full Authentication System</h3>
+        <p>Complete user authentication solution with login and registration.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Your Name" />
+
+      <input type="email" id="email" placeholder="Your Email" />
+
+      <textarea id="message" placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+      <p id="formMessage"></p>
+
+    </form>
+  </section>
+
+  <!-- Scroll Button -->
+  <button id="scrollTopBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
